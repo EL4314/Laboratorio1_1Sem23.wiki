@@ -8,11 +8,11 @@ En la página oficial [aquí](https://ubuntu.com/download/desktop)
   
 [Aquí](https://www.virtualbox.org)
 
-Una vez descargado virtualbox y la imagen iso, se procede con le setup de la VM.
+Una vez descargado virtualbox y la imagen iso, se procede con la setup de la VM.
 
 ### VM Setup
 
-Se utilizará la imagen iso para realizar una instalción corriente de Ubuntu en unamaquina virtual.
+Se utilizará la imagen iso para realizar una instalación corriente de Ubuntu en una maquina virtual.
 
 Seleccione nueva para crear una nueva máquina virtual
 
@@ -27,7 +27,7 @@ Seleccione un nombre, una ubicación con suficiente espacio y la imagen iso de u
 
 #### **Importante** 
 
-Seleccione Skip Unattender Installation, esto es necesario para realizar la instalacion de ubuntu de forma manual, de lo contrario tendrá problemas de root.
+Seleccione Skip Unattended Installation, esto es necesario para realizar la instalacion de ubuntu de forma manual, de lo contrario tendrá problemas de root.
 
 ![Basic](imags/vm2.jpeg)
 
@@ -35,13 +35,14 @@ Para el hardware asignado seleccione una cantidad generosa para que la instalaci
 
 ![Hardware](imags/vm3.jpeg)
 
-Para el disco es importante que escoja una cantidad mayor a 25 GB, este espacio no se boquea en su disco duro a menos que así lo especifique, seleccione disco virtual para que la memoria se asgine conforme la usa.
+Para el disco es importante que escoja una cantidad mayor a 25 GB, este espacio no se bloquea en su disco duro a menos que así lo especifique, seleccione disco virtual para que la memoria se asgine conforme la usa.
 
 ![Disk](imags/vm4.jpeg)
 
+ Seleccione terminar e inicie la VM, esta booteara a la imagen iso para realizar la instalación
 
 
-### Pasos en la instalación de Ubuntu dentro de la VM
+### Pasos de la instalación de Ubuntu dentro de la VM
 
 Seleccione su lenguaje de preferencia y la opción de install Ubuntu
 ![Install Ubuntu](imags/vm4_1.jpeg)
@@ -54,6 +55,8 @@ En este punto talvez no pueda cliclear el boton de siguiente, **utilice tab, fle
 
 ![Minimal installation](imags/vm4_2.jpeg)
 
+Las opciones relacionadas a los discos solo viven en el espacio asignad a la VM, por lo que seleccionamos erase disk and install por simplicidad, si está siguiendo este tutorial para una instalación nativa de ubuntu(osea no un VM), busque referencias para la configuración de unidades de disco.
+
 ![Erase disk](imags/vm4_3.jpeg)
 
 ![Erase disk](imags/vm4_4.jpeg)
@@ -63,7 +66,7 @@ Escriba un nombre de usuario y contraseña
 
 Espere a que se realice la instalación y reinicie el sistema virtual
 
-Presione  enter
+Presione  enter cuando se le indica
 
 Para poder agrandar la pantalla, vaya a Entrada/Insertar imagen de CD de las Guest Additions
 
@@ -72,7 +75,7 @@ Para poder agrandar la pantalla, vaya a Entrada/Insertar imagen de CD de las Gue
 
 Luego abra la carpeta, click derecho y abrir en terminal
 
-![Open in terminal](/imags/vm4_7.jpeg)
+![Open in terminal](imags/vm4_7.jpeg)
 
 Corra el archivo autorun.sh con `./autorun.sh` y espere a que termine el proceso
 
@@ -84,7 +87,7 @@ Corra el archivo autorun.sh con `./autorun.sh` y espere a que termine el proceso
  
  ### Para copiar y pegar archivos
  
-En configuración, general, avanzado, seleccione bidireccional para poder compartir el portapapeles desde y hacia el la VM
+En configuración de virtualbox, general, avanzado, seleccione bidireccional para poder compartir el portapapeles desde y hacia la VM.
  
  ![bidireecional](imags/vm4_9.jpeg)
  

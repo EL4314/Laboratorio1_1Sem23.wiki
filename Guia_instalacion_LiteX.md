@@ -5,24 +5,43 @@ LiteX es un framework	que provee con infraestructura conveniente y eficiente par
 
 Para instalarlo en una terminal de Ubuntu puede ejecutar los siguientes comandos
 
-`sudo apt update`
+#### Requisitos
 
-`sudo apt upgrade`
+`sudo apt install python3-pip`
+`sudo apt install git`
+`pip3 install meson`
+`sudo apt install ninja-build`
+`sudo apt install verilator`
+
+
+#### Instalación LiteX
+
+Hacer un nuevo dierctorio para LiteX
+
+`mkdir litex`
+ 
+ `cd litex`
 
  `wget https://raw.githubusercontent.com/enjoy-digital/litex/master/litex_setup.py `
  
 `chmod +x litex_setup.py `
 
 `./litex_setup.py --init --install --user --config=full `
+
 `pip3 install meson ninja `
 
-`./litex_setup.py --gcc=riscv`
+`sudo ./litex_setup.py --gcc=riscv`
 
 ### Instalar Verilator
 
  `sudo apt install libevent-dev libjson-c-dev verilator`
  
  ### Correr una simulacióne en LiteX
+ 
+ Exporta el path
+ 
+ `export PATH=$PATH:~/.local/bin # temporary (limited to the current terminal)`
+ 
 `litex_sim --cpu-type=vexriscv  `
  
  
@@ -30,3 +49,8 @@ Para instalarlo en una terminal de Ubuntu puede ejecutar los siguientes comandos
  ![BIOS](https://raw.githubusercontent.com/enjoy-digital/litex/master/doc/bios_screenshot.png)
  
  Escriba `help` para ver las opciones de consola de la bios
+ 
+ Esta guía se basa en las siguiente referencias: 
+ 
+ [Welcome to LiteX!
+](https://github.com/enjoy-digital/litex/blob/master/README.md)
