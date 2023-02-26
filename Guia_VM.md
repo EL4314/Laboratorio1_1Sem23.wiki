@@ -1,10 +1,10 @@
-	#Guía de instalación para una máquina virtual con Ubuntu 20.04 LTS y virtual box
+# Guía de instalación para una máquina virtual con Ubuntu 20.04 LTS y virtual box
 
-##Descargar la imagen de Ubuntu 20.04 LTS 
+## Descargar la imagen de Ubuntu 20.04 LTS 
 
 En la página oficial [aquí](https://ubuntu.com/download/desktop)
 
-##Descargar e instalar  [virtualbox](https://www.virtualbox.org)
+## Descargar e instalar  [virtualbox](https://www.virtualbox.org)
 
 Se utilizará la imagen iso para realizar una instalción corriente de Ubuntu en unamaquina virtual.
 
@@ -19,26 +19,26 @@ Seleccione modo expero
 
 Seleccione un nombre, una ubicación con suficiente espacio y la imagen iso de ubuntu que descargó. 
 #Importante 
-Seleccione Skip Unattender Installation, esto es necesario ya que para realizar la instalacion de ubuntu de forma manual, de lo contrario tendrá problemas de root.
+Seleccione Skip Unattender Installation, esto es necesario ya que realizar la instalacion de ubuntu de forma manual, de lo contrario tendrá problemas de root.
 
 ![Basic](imags/vm2.jpeg)
 
-Para el hardware asignado seleccione una cantidad verte, estos valores pueden editarse luego en la configuacion de virtual box.
+Para el hardware asignado seleccione una cantidad generosa, estos valores pueden editarse luego en la configuacion de virtual box.
 ![Hardware](imags/vm3.jpeg)
 
-Para el disco es importante que escoja una cantidad mayor a 25 GB, este espacio no se boquea en su disco duro a menos que así lo especifique, seleccione .. para que la memoria se asgine conforme la usa.
+Para el disco es importante que escoja una cantidad mayor a 25 GB, este espacio no se boquea en su disco duro a menos que así lo especifique, seleccione disco virtual para que la memoria se asgine conforme la usa.
 ![Disk](imags/vm4.jpeg)
 
 
 
-###Pasos en la instalación de Ubuntu dentro de la VM
+### Pasos en la instalación de Ubuntu dentro de la VM
 
 Seleccione su lenguaje de preferencia y la opción de install Ubuntu
 ![Install Ubuntu](/imags/vm4_1.jpeg)
 
 Seleccione el keyboard layout de su preferencia
 
-En este punto talvez no pueda cliclear el boton de siguiente, utilice tab, flechas y enter para continuar. (flecha derecha 2 veces)
+En este punto talvez no pueda cliclear el boton de siguiente, **utilice tab, flechas y enter para continuar. (flecha derecha 2 veces)**
 
 ![Keyboard](/imags/vm4_2.jpeg)
 
@@ -69,7 +69,8 @@ Corra el archivo autorun.sh con `./autorun.sh` y espere a que termine el proceso
  
  Ejecute en la terminal `sudo apt update` y `sudo apt upgrade` y reinicie para actualizar el sistema
  
- Esta guía se basa en las siguientes fuentes: 
+ Esta guía se basa en las siguientes fuentes:
+  
  [How to run an Ubuntu Desktop Virtual machine using VirtualBox 7](https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#1-overview)
  
  [How to Install Ubuntu 22.04 LTS on VirtualBox in Windows 11](https://www.youtube.com/watch?v=v1JVqd8M3Yc)
