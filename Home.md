@@ -6,4 +6,4 @@ Si utiliza algún sistema operatino UNIX o ya cuenta con un máquina virtual pue
 
 Guía instalación de LiteX
 
-this is code
+`this is code`
