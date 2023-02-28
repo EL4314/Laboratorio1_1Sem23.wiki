@@ -51,7 +51,7 @@ Hacer un nuevo dierctorio para LiteX
  Escriba `help` para ver las opciones de consola de la bios
  
  Control-C para salir (matar proceso)
- 
+ También puede ejecuta el siguiente [demo](https://github.com/enjoy-digital/litex/wiki/SoC-Simulator)
  Esta guía se basa en las siguiente referencias: 
  
  [Welcome to LiteX!
