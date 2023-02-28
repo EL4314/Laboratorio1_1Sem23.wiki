@@ -1,17 +1,14 @@
 # Guía de instalación de LiteX
 
 ### ¿Qué es LiteX?
-LiteX es un framework	que provee con infraestructura conveniente y eficiente para la creación de nucleos en FPGA y SoC a la medida según sus necesidades.
+LiteX es un framework	que provee con infraestructura conveniente y eficiente para la creación de nucleos en FPGA y SoC en corto tiempo.
 
 Para instalarlo en una terminal de Ubuntu puede ejecutar los siguientes comandos
 
 #### Requisitos
 
-`sudo apt install python3-pip`
-`sudo apt install git`
+`sudo apt install python3-pip git ninja-build verilator`
 `pip3 install meson`
-`sudo apt install ninja-build`
-`sudo apt install verilator`
 
 
 #### Instalación LiteX
@@ -28,7 +25,7 @@ Hacer un nuevo dierctorio para LiteX
 
 `./litex_setup.py --init --install --user --config=full `
 
-`pip3 install meson ninja `
+`pip3 install ninja `
 
 `sudo ./litex_setup.py --gcc=riscv`
 
@@ -42,6 +39,9 @@ Hacer un nuevo dierctorio para LiteX
  
  `export PATH=$PATH:~/.local/bin # temporary (limited to the current terminal)`
  
+ Debe ejecutar este comando cada vez que quiera utilizar LiteX es una terminal, o puede añadirlo permanentemente al PATH con el siguiente tutorial: [link](https://phoenixnap.com/kb/linux-add-to-path)
+ 
+ 
 `litex_sim --cpu-type=vexriscv  `
  
  
@@ -49,6 +49,8 @@ Hacer un nuevo dierctorio para LiteX
  ![BIOS](https://raw.githubusercontent.com/enjoy-digital/litex/master/doc/bios_screenshot.png)
  
  Escriba `help` para ver las opciones de consola de la bios
+ 
+ Control-C para salir (matar proceso)
  
  Esta guía se basa en las siguiente referencias: 
  

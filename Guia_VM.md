@@ -55,7 +55,7 @@ En este punto talvez no pueda cliclear el boton de siguiente, **utilice tab, fle
 
 ![Minimal installation](imags/vm4_2.jpeg)
 
-Las opciones relacionadas a los discos solo viven en el espacio asignad a la VM, por lo que seleccionamos erase disk and install por simplicidad, si está siguiendo este tutorial para una instalación nativa de ubuntu(osea no un VM), busque referencias para la configuración de unidades de disco.
+Las opciones relacionadas a los discos solo viven en el espacio asignado a la VM, por lo que seleccionamos erase disk and install por simplicidad, si está siguiendo este tutorial para una instalación nativa de ubuntu(osea no un VM), busque referencias para la configuración de unidades de disco.
 
 ![Erase disk](imags/vm4_3.jpeg)
 
