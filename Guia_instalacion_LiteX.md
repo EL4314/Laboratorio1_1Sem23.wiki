@@ -8,6 +8,7 @@ Para instalarlo en una terminal de Ubuntu puede ejecutar los siguientes comandos
 #### Requisitos
 
 `sudo apt install python3-pip git ninja-build verilator`
+
 `pip3 install meson`
 
 
@@ -51,7 +52,9 @@ Hacer un nuevo dierctorio para LiteX
  Escriba `help` para ver las opciones de consola de la bios
  
  Control-C para salir (matar proceso)
- También puede ejecuta el siguiente [demo](https://github.com/enjoy-digital/litex/wiki/SoC-Simulator)
+ 
+ También puede ejecutar el siguiente [demo](https://github.com/enjoy-digital/litex/wiki/SoC-Simulator)
+ 
  Esta guía se basa en las siguiente referencias: 
  
  [Welcome to LiteX!
