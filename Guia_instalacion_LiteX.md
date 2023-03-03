@@ -1,7 +1,7 @@
 # Guía de instalación de LiteX
 
 ### ¿Qué es LiteX?
-LiteX es un framework	que provee con infraestructura conveniente y eficiente para la creación de sistemas en chip (SoC, _System-on-chip_ en FPGA y SoC en corto tiempo.
+LiteX es un framework	que provee con infraestructura conveniente y eficiente para la creación de sistemas en chip (SoC, _System-on-chip_)  corto tiempo y con la posibilidad de desplegarlos en una FPGA.
 
 Para instalarlo en una terminal de Ubuntu puede ejecutar los siguientes comandos
 
