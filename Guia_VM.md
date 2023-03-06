@@ -30,11 +30,11 @@ Seleccione _Skip Unattended Installation_, esto es necesario para realizar la in
 
 ![Basic](imags/vm2.jpeg)
 
-Para el hardware asignado seleccione una cantidad generosa para que la instalación no dure demasiado, estos valores pueden editarse luego en la configuacion de virtual box.
+Para el hardware asignado seleccione una cantidad generosa para que la instalación no dure demasiado, estos valores pueden editarse luego en la configuración de VirtualBox.
 
 ![Hardware](imags/vm3.jpeg)
 
-Para el disco es importante que escoja una cantidad mayor a 25 GB, este espacio no se bloquea en su disco duro a menos que así lo especifique, seleccione disco virtual para que la memoria se asgine conforme la usa.
+Para el disco es importante que escoja una cantidad mayor a 25 GB, este espacio no se bloquea en su disco duro a menos que así lo especifique, seleccione disco virtual para que la memoria se asigne conforme la usa.
 
 ![Disk](imags/vm4.jpeg)
 
@@ -54,25 +54,25 @@ En este punto talvez no pueda cliclear el boton de siguiente, **utilice tab, fle
 
 ![Minimal installation](imags/vm4_2.jpeg)
 
-Las opciones relacionadas a los discos solo viven en el espacio asignado a la VM, por lo que seleccionamos erase disk and install por simplicidad, si está siguiendo este tutorial para una instalación nativa de ubuntu(osea no un VM), busque referencias para la configuración de unidades de disco.
+Las opciones relacionadas a los discos solo viven en el espacio asignado a la VM, por lo que seleccionamos erase disk and install por simplicidad, si está siguiendo este tutorial para una instalación nativa de Ubuntu (esto es, no una VM), busque referencias para la configuración de unidades de disco.
 
 ![Erase disk](imags/vm4_3.jpeg)
 
 ![Erase disk](imags/vm4_4.jpeg)
 
-Escriba un nombre de usuario y contraseña
+Escriba un nombre de usuario y contraseña.
 ![Username](imags/vm4_5.jpeg)
 
-Espere a que se realice la instalación y reinicie el sistema virtual
+Espere a que se realice la instalación y reinicie el sistema virtual.
 
-Presione  enter cuando se le indica
+Presione _enter_ cuando se le indica
 
 Para poder agrandar la pantalla, vaya a Entrada/Insertar imagen de CD de las Guest Additions
 
 ![CD](imags/vm4_6.jpeg)
 
 
-Luego abra la carpeta, click derecho y abrir en terminal
+Luego abra la carpeta, click derecho y abrir en terminal.
 
 ![Open in terminal](imags/vm4_7.jpeg)
 
@@ -82,11 +82,11 @@ Corra el archivo autorun.sh con `./autorun.sh` y espere a que termine el proceso
  
  Una vez hecho esto debería poder agrandar la pantalla.
  
- Ejecute en la terminal `sudo apt update` y `sudo apt upgrade` y apague y/o reinicie para actualizar el sistema
+ Ejecute en la terminal `sudo apt update` y `sudo apt upgrade` y apague y/o reinicie para actualizar el sistema.
  
  ### Para copiar y pegar archivos
  
-En configuración de virtualbox, general, avanzado, seleccione bidireccional para poder compartir el portapapeles desde y hacia la VM.
+En configuración de VirtualBox, general, avanzado, seleccione bidireccional para poder compartir el portapapeles desde y hacia la VM.
  
  ![bidireecional](imags/vm4_9.jpeg)
  
