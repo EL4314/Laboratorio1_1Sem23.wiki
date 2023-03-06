@@ -26,7 +26,7 @@ Seleccione un nombre, una ubicación con suficiente espacio y la imagen iso de u
 
 #### **Importante** 
 
-Seleccione Skip Unattended Installation, esto es necesario para realizar la instalacion de ubuntu de forma manual, de lo contrario tendrá problemas de root.
+Seleccione _Skip Unattended Installation_, esto es necesario para realizar la instalación de Ubuntu de forma manual, de lo contrario tendrá problemas de root.
 
 ![Basic](imags/vm2.jpeg)
 
@@ -38,7 +38,7 @@ Para el disco es importante que escoja una cantidad mayor a 25 GB, este espacio 
 
 ![Disk](imags/vm4.jpeg)
 
- Seleccione terminar e inicie la VM, esta booteara a la imagen iso para realizar la instalación
+Seleccione terminar e inicie la VM, esta "booteara" a la imagen iso para realizar la instalación.
 
 
 ### Pasos de la instalación de Ubuntu dentro de la VM
