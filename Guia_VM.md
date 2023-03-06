@@ -14,7 +14,7 @@ Una vez descargado VirtualBox y la imagen `.iso`, se procede con la setup de la 
 
 Se utilizará la imagen `.iso` para realizar una instalación corriente de Ubuntu en una máquina virtual.
 
-Seleccione nueva para crear una nueva máquina virtual
+Seleccione nueva para crear una nueva máquina virtual.
 
 ![Seleccione nueva](https://lh5.googleusercontent.com/9qjVTUIYb156EpeJ_ttAPgg_lZgpmR_6CD8G25O7G0PAp1-uxI4LMhR2bEiQxSVEszjnZVqzGby3ycr6Btv1esQIs7JIItyOE1Do09hAG8HbErivtu1UCgiPm_USC8bUfPxM3e1zWTyewkFAVbkLPPR2Y1n24aOQB21yjqUdYItkneNeMQ-pnY-utcjZFQ)
 
