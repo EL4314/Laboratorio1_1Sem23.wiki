@@ -48,7 +48,7 @@ Seleccione su lenguaje de preferencia y la opción de install Ubuntu
 
 Seleccione el keyboard layout de su preferencia
 
-En este punto talvez no pueda cliclear el boton de siguiente, **utilice tab, flechas y enter para continuar. (flecha derecha 2 veces)**
+En este punto talvez no pueda cliclear el boton de siguiente, **utilice tab, flechas y enter para continuar (flecha derecha 2 veces).**
 
 ![Keyboard](imags/vm4_12.jpeg)
 
