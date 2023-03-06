@@ -77,11 +77,11 @@ Luego abra la carpeta, click derecho y abrir en terminal
 
 ![Open in terminal](imags/vm4_7.jpeg)
 
-Corra el archivo autorun.sh con `./autorun.sh` y espere a que termine el proceso
+Corra el archivo autorun.sh con `./autorun.sh` y espere a que termine el proceso. Probablemente necesite ejecutar dicho script como `sudo`. Además, probable que antes de correr el script necesite instalar `gcc` y otras herramientas necesarias para que los drivers se construyan. Esto lo puede hacer con el comando: `sudo apt install build-essential`.
 
 ![autorun](imags/vm4_8.jpeg)
  
- Una vez hecho esto debeŕia poder agrandar la pantalla
+ Una vez hecho esto debería poder agrandar la pantalla.
  
  Ejecute en la terminal `sudo apt update` y `sudo apt upgrade` y apague y/o reinicie para actualizar el sistema
  
