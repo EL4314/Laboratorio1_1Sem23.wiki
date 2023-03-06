@@ -1,6 +1,6 @@
-# Guía de instalación para una máquina virtual con Ubuntu 20.04 LTS y virtual box
+# Guía de instalación para una máquina virtual con Ubuntu 22.04 LTS y virtual box
 
-### Descargar la imagen de Ubuntu 20.04 LTS 
+### Descargar la imagen de Ubuntu 22.04 LTS 
 
 En la página oficial [aquí](https://ubuntu.com/download/desktop)
 
