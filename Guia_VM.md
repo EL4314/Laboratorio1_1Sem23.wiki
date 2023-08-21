@@ -6,7 +6,7 @@ En la página oficial [aquí](https://ubuntu.com/download/desktop)
 
 ### Descargar e instalar VirtualBox
   
-[Aquí] (https://www.virtualbox.org) podrá encontrar una versión de VirtualBox para su versión de sistema operativo.
+[Aquí](https://www.virtualbox.org) podrá encontrar una versión de VirtualBox para su versión de sistema operativo.
 
 Una vez descargado VirtualBox y la imagen `.iso`, se procede con la setup de la máquina virtual (VM).
 

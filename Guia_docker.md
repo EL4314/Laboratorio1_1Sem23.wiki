@@ -42,7 +42,7 @@ Corra el contenedor e instale lo que requiera, con el contendor corriendo, puede
 ### Ejemplo
 
 ```bash
-(base) daniel@daniel-Latitude-7420:~/arqui/lab1$ docker ps
+$ docker ps
 CONTAINER ID   IMAGE                        COMMAND       CREATED         STATUS         PORTS     NAMES
 6537107f37ce   danielg1010/ubuntu-litex-1   "/bin/bash"   4 minutes ago   Up 4 minutes             heuristic_euler
 ```
@@ -50,14 +50,14 @@ CONTAINER ID   IMAGE                        COMMAND       CREATED         STATUS
 Tomamos el `CONTAINER ID` y ejecutamos `docker commit`, en este caso guardamos la nueva imagen con el nombre litex-1-nano
 
 ```bash
-(base) daniel@daniel-Latitude-7420:~/arqui/lab1$ docker commit 6537107f37ce litex-1-nano
+$ docker commit 6537107f37ce litex-1-nano
 sha256:f469d021b4b564fd481c474859cb37dff2ca5f4d289f5fadd3c9498275e58ff5
 ```
 
 Luego corremos `docker images` podemos verificar que la nueva imagen se guardó correctamente:
 
 ```bash
-(base) daniel@daniel-Latitude-7420:~/arqui/lab1$ docker images
+$ docker images
 REPOSITORY                   TAG       IMAGE ID       CREATED         SIZE
 litex-1-nano                 latest    f469d021b4b5   3 seconds ago   3.11GB
 danielg1010/ubuntu-litex-1   latest    c7fd2b68cdef   5 days ago      3.11GB
@@ -66,11 +66,11 @@ danielg1010/ubuntu-litex-1   latest    c7fd2b68cdef   5 days ago      3.11GB
 En este caso cambiamos el nombre de la imagen, pero podemos utilizar el mismo nombre y cambiar solamente el tag:
 
 ```bash
-(base) daniel@daniel-Latitude-7420:~/arqui/lab1$ docker tag danielg1010/ubuntu-litex-1:latest danielg1010/ubuntu-litex-1:v1 
+$ docker tag danielg1010/ubuntu-litex-1:latest danielg1010/ubuntu-litex-1:v1 
 ```
 
 ```bash 
-(base) daniel@daniel-Latitude-7420:~/arqui/lab1$ docker images
+$ docker images
 danielg1010/ubuntu-litex-1   latest    c7fd2b68cdef   5 days ago           3.11GB
 danielg1010/ubuntu-litex-1   v1        c7fd2b68cdef   5 days ago           3.11GB
 ```
@@ -80,7 +80,7 @@ danielg1010/ubuntu-litex-1   v1        c7fd2b68cdef   5 days ago           3.11G
 En este ejemplo con el flag `-v` vamos a compartir el directorio `/home/daniel/arqui/lab1` con el contenedor de docker como `/root/lab1`:
 
 ```bash 
-(base) daniel@daniel-Latitude-7420:~/arqui/lab1$ docker run -it -v /home/daniel/arqui/lab1:/root/lab1 danielg1010/ubuntu-litex-1:v1 
+$ docker run -it -v /home/daniel/arqui/lab1:/root/lab1 danielg1010/ubuntu-litex-1:v1 
 root@91e2c24e1916:/# cd
 root@91e2c24e1916:~# ls      
 lab1  litex
