@@ -4,12 +4,12 @@ Descarga la maquina virtual para el lab1, archivo `.ova` [aquí](https://estudia
 
 Una vez tenga este archivo con extensión `.ova` lo puede importar con virtual box, si no tiene instalado virtual box, puede ir a la primer sección de la guía [Guia de instalación de VM](Guia_VM.md). En virtual box seleccionamos importar:
 
-![importar](imags/importar.png)
+![importar](imags/import.png)
 
 Luego seleccionamos la ruta donde descargamos el archivo `.ova`
 
 ![path](imags/path.png)
 
-Finalmente escogemos la configuración, este puede tardar unos minutos:
+Finalmente escogemos la configuración, este proceso puede tardar unos minutos:
 
 ![config](imags/config.png)
