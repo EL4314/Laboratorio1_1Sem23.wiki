@@ -1,3 +1,9 @@
+# ¿Qué es docker?
+
+Docker es una plataforma de software que le permite crear, probar e implementar aplicaciones rápidamente. **Docker empaqueta software en unidades estandarizadas llamadas contenedores que incluyen todo lo necesario para que el software se ejecute, incluidas bibliotecas, herramientas de sistema, código y tiempo de ejecución.**
+
+![docker](imags/docker-engine-1.png)
+
 # Instalar docker
 
 Para la instalación de docker se le proporciona este tutorial de DigitalOcean: [link](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
@@ -23,6 +29,8 @@ Al correr la imagen con `docker run` se genera una instancia de la imagen, la cu
 ```bash
 docker run -it danielg1010/ubuntu-litex-1
 ```
+
+![images-containers](imags/docker_imagenes_contenedores.png)
 
 Una vez lo tenga corriendo la terminal luce así:
 
