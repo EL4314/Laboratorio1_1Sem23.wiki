@@ -6,7 +6,7 @@ Docker es una plataforma de software que le permite crear, probar e implementar 
 
 # Instalar docker
 
-La instalación de docker puede realizarse de forma sencilla descargando docker desktop en el sitio web de [docker](https://www.docker.com/products/docker-desktop/), alternativamente puede intalar docker mediante línea de comandos con este tutorial de DigitalOcean: [link](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+La instalación de docker puede realizarse de forma sencilla descargando docker desktop en el sitio web de [docker](https://www.docker.com/products/docker-desktop/). Alternativamente puede instalar docker mediante línea de comandos con este tutorial de DigitalOcean: [link](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
 
 Una vez instalado docker asegurese de tener el docker-daemon corriendo en su sistema ya sea windows (ejecutar docker desktop) o linux (sudo systemctl start docker). 
 
@@ -46,7 +46,7 @@ El contenedor tiene instalado `vim` como editor de texto, puede instalar cualqui
 
 # Corriendo un contenedor ya creado
 
-Cuando usted crea un contenedor a partir de una imagen esa instancia del contenedor aparece con el comando `docker ps` si está corriendo, si no, aparecerá en el historial con `dockerps -a` en este historial usted puede tomar el id del contenedor. Esta instancia guarda lo que usted haya hecho dentro del contenedor. Para reactivar una instancia de un contenedor realizando los siguientes pasos:
+Cuando usted crea un contenedor a partir de una imagen esa instancia del contenedor aparece con el comando `docker ps` si está corriendo, si no, aparecerá en el historial con `dockerps -a` en este historial usted puede tomar el id del contenedor. Esta instancia guarda lo que usted haya hecho dentro del contenedor. Puede reactivar una instancia de un contenedor realizando los siguientes pasos:
 
 #### Tomar el `CONTAINER ID` con `docker ps -a`
 
