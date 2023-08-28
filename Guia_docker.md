@@ -6,7 +6,9 @@ Docker es una plataforma de software que le permite crear, probar e implementar 
 
 # Instalar docker
 
-Para la instalación de docker se le proporciona este tutorial de DigitalOcean: [link](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+La instalación de docker puede realizarse de forma sencilla descargando docker desktop en el sitio web de [docker](https://www.docker.com/products/docker-desktop/), alternativamente puede intalar docker mediante línea de comandos con este tutorial de DigitalOcean: [link](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+
+Una vez instalado docker asegurese de tener el docker-daemon corriendo en su sistema ya sea windows (ejecutar docker desktop) o linux (sudo systemctl start docker). 
 
 # Descargar la imagen con liteX instalado
 
@@ -35,52 +37,40 @@ docker run -it danielg1010/ubuntu-litex-1
 Una vez lo tenga corriendo la terminal luce así:
 
 ```bash
-root@7bf2fd434ef7:/
+root@6537107f37ce:/
 ```
 
 Puede usar `cd` para ir al directorio `root`, allí se encuentra una carpeta llamada `liteX`, la ruta de liteX es: `/root/litex`. 
 
-El contenedor tiene instalado `vim` como editor de texto, puede instalar cualquier otro editor de su preferencia con `apt install`, sin embargo, todo lo que haga en el contenedor solo se mantiene por esa sesión, para guardar cambios debe hacer un `docker commit` con el cual genera otra imagen de docker basada en el estado actual del contenedor.
+El contenedor tiene instalado `vim` como editor de texto, puede instalar cualquier otro editor de su preferencia con `apt install`, sin embargo, todo lo que haga en el contenedor solo se mantiene para ese contenedor.
 
-# Como generar una nueva imagen a partir de un contenedor que está corriendo
+# Corriendo un contenedor ya creado
 
-Corra el contenedor e instale lo que requiera, con el contendor corriendo, puede utilizar `docker ps` para ver verificar que está corriendo y también ver el ID el cual se necesita para generar la nueva imagen.
+Cuando usted crea un contenedor a partir de una imagen esa instancia del contenedor aparece con el comando `docker ps` si está corriendo, si no, aparecerá en el historial con `dockerps -a` en este historial usted puede tomar el id del contenedor. Esta instancia guarda lo que usted haya hecho dentro del contenedor. Para reactivar una instancia de un contenedor realizando los siguientes pasos:
 
-
-### Ejemplo
+#### Tomar el `CONTAINER ID` con `docker ps -a`
 
 ```bash
+$ docker ps -a
+CONTAINER ID   IMAGE                           COMMAND       CREATED       STATUS                          PORTS     NAMES
+6537107f37ce   danielg1010/ubuntu-litex-1:v1   "/bin/bash"   7 days ago    Exited (0) About a minute ago             heuristic_euler
+```
+
+#### Iniciar el contenedor en el background con `docker start CONTAINER ID` y verificar con `docker ps` que el mismo está corriendo.
+
+```bash
+$ docker start 6537107f37ce
+6537107f37ce
 $ docker ps
-CONTAINER ID   IMAGE                        COMMAND       CREATED         STATUS         PORTS     NAMES
-6537107f37ce   danielg1010/ubuntu-litex-1   "/bin/bash"   4 minutes ago   Up 4 minutes             heuristic_euler
+CONTAINER ID   IMAGE                        COMMAND       CREATED      STATUS         PORTS     NAMES
+6537107f37ce   danielg1010/ubuntu-litex-1   "/bin/bash"   7 days ago   Up 8 seconds             heuristic_euler
 ```
-    
-Tomamos el `CONTAINER ID` y ejecutamos `docker commit`, en este caso guardamos la nueva imagen con el nombre litex-1-nano
+
+#### Conectarse a la terminal del contenedor con `docker attach CONTAINER ID`
 
 ```bash
-$ docker commit 6537107f37ce litex-1-nano
-sha256:f469d021b4b564fd481c474859cb37dff2ca5f4d289f5fadd3c9498275e58ff5
-```
-
-Luego corremos `docker images` podemos verificar que la nueva imagen se guardó correctamente:
-
-```bash
-$ docker images
-REPOSITORY                   TAG       IMAGE ID       CREATED         SIZE
-litex-1-nano                 latest    f469d021b4b5   3 seconds ago   3.11GB
-danielg1010/ubuntu-litex-1   latest    c7fd2b68cdef   5 days ago      3.11GB
-```
-
-En este caso cambiamos el nombre de la imagen, pero podemos utilizar el mismo nombre y cambiar solamente el tag:
-
-```bash
-$ docker tag danielg1010/ubuntu-litex-1:latest danielg1010/ubuntu-litex-1:v1 
-```
-
-```bash 
-$ docker images
-danielg1010/ubuntu-litex-1   latest    c7fd2b68cdef   5 days ago           3.11GB
-danielg1010/ubuntu-litex-1   v1        c7fd2b68cdef   5 days ago           3.11GB
+$ docker attach 6537107f37ce
+root@6537107f37ce:/# 
 ```
 
 # Como compartir archivos del sistema con un contenedor 
