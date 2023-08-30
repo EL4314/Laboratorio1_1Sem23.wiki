@@ -7,6 +7,8 @@ Para instalarlo en una terminal de Ubuntu puede ejecutar los siguientes comandos
 
 #### Requisitos
 
+`sudo apt update`
+
 `sudo apt install python3-pip git ninja-build verilator`
 
 `pip3 install meson`
