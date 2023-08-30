@@ -10,6 +10,8 @@ La instalación de docker puede realizarse de forma sencilla descargando docker 
 
 Una vez instalado docker asegurese de tener el docker-daemon corriendo en su sistema ya sea windows (ejecutar docker desktop) o linux (sudo systemctl start docker). 
 
+Las siguientes secciones de la guía muestran varios de los comandos que pueden utilizar en docker, para lograr trabajar con liteX, los mismos también se ejemplifican en esta [video guia](https://estudianteccr-my.sharepoint.com/:v:/g/personal/dani1010_estudiantec_cr/Ebsn6RaObZ9Bq-B29HjKaKkBbvADmG1iqbCMvKupfrX2UA?e=K6fguD) la cual muestra como descargar y utilizar docker en windows con powershell.
+
 # Descargar la imagen con liteX instalado
 
 La imagen se encuentra en docker hub, esta puede ser descargada de forma sencilla con el comando `docker pull`.
